@@ -42,7 +42,7 @@ and visit http://localhost:8000.
 ### When a product launches
 
 1. In the **Building now** section, move its card from the "launching soon" grid up to a full `feature` block, or change its badge from `Soon` to `Live` and add a link.
-2. Update the numbers in the hero stats (`products live today`, `launching soon`).
+2. Update the numbers in the hero stats (`projects live today`, `launching soon`) and the sentence under "Products I'm shipping".
 
 ### Re-render the social preview image
 
